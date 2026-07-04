@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Quest</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="quiz-card">
+
+            <h1>Knowledge Quest</h1>
+
+            <!-- Welcome Screen -->
+            <div id="welcome-screen">
+
+                <h2>Welcome Adventurer 👋</h2>
+
+                <p class="welcome-text">
+                    Test your HTML, CSS and JavaScript skills across three exciting levels.
+                </p>
+
+                <button id="start-btn" class="primary-btn">
+                    Start Adventure
+                </button>
+
+            </div>
+
+            <!-- Quiz Screen -->
+            <div id="quiz-screen" class="hidden">
+
+                <div class="level-header">
+
+                    <h2 id="level-title">
+                        Level 1
+                    </h2>
+
+                    <p id="motivation">
+                        Every expert was once a beginner—let's get started!
+                    </p>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div id="progress-fill"></div>
+
+                </div>
+
+                <p id="progress-text">
+                    Question 1 of 5
+                </p>
+
+                <h2 id="question">
+                    Question appears here
+                </h2>
+
+                <div id="answer-buttons" class="answer-grid">
+
+                </div>
+
+                <button id="next-btn" class="primary-btn">
+                    Next →
+                </button>
+
+            </div>
+
+            <!-- Result Screen -->
+
+            <div id="result-screen" class="hidden">
+
+                <h2 id="result-title"></h2>
+
+                <h3 id="score"></h3>
+
+                <p id="result-message"></p>
+
+                <button id="continue-btn" class="primary-btn">
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
